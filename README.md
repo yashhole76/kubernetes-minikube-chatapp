@@ -3,11 +3,11 @@ Real-time chat app (React, Node.js, MongoDB) containerized with Docker and deplo
 
 # Full-Stack Chat App on Kubernetes (Minikube on AWS EC2)
 
-A real-time chat application ("Chatt") containerized with Docker, pushed to Docker Hub, and deployed on a Minikube Kubernetes cluster running on an AWS EC2 Ubuntu instance.
+**k8s-minikube-chat Application** is a real-time chat app containerized with Docker, pushed to Docker Hub, and deployed on a Minikube Kubernetes cluster running on an AWS EC2 Ubuntu instance.
 
 ![Chat app working](screenshots/01-chat-app-working.png)
 
-> The application source code and the original manifests come fromgithub. This repository documents my own build, deployment and troubleshooting of that app on Kubernetes.
+The application source code and original manifests come from an open-source project on GitHub. This repository documents my own build, deployment and troubleshooting of that app on Kubernetes.
 
 ## Architecture
 
